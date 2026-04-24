@@ -9,38 +9,11 @@ function App() {
     <ReactFlowProvider>
       <div
         style={{
+          display: "flex",
           height: "100vh",
           fontFamily: "Arial, sans-serif",
-          display: "flex",
-          flexDirection: "column",
         }}
       >
-        <div
-          style={{
-            padding: "16px 24px",
-            borderBottom: "1px solid #e5e7eb",
-            background: "#ffffff",
-          }}
-        >
-          <h1
-            style={{
-              margin: 0,
-              fontSize: 28,
-              fontWeight: 700,
-              color: "#1e293b",
-            }}
-          >
-            HR Workflow
-          </h1>
-        </div>
-
-        <div
-          style={{
-            display: "flex",
-            flex: 1,
-            minHeight: 0,
-          }}
-        >
         {/* LEFT SIDEBAR */}
         <div
           style={{
@@ -53,7 +26,7 @@ function App() {
           <Sidebar />
         </div>
 
-        {/* CENTER CANVAS */}
+        {/* CENTER*/}
         <div
           style={{
             flex: 1,
@@ -73,7 +46,7 @@ function App() {
             flexDirection: "column",
           }}
         >
-          {/* Inspector */}
+          
           <div
             style={{
               padding: 16,
@@ -83,7 +56,7 @@ function App() {
             <Inspector />
           </div>
 
-          {/* Simulation */}
+         
           <div
             style={{
               padding: 16,
@@ -93,7 +66,6 @@ function App() {
           >
             <SimulationPanel />
           </div>
-        </div>
         </div>
       </div>
     </ReactFlowProvider>

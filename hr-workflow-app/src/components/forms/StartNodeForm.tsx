@@ -15,7 +15,7 @@ export default function StartNodeForm({ node }: any) {
         }
       />
 
-      {/* Metadata (simple key-value as JSON string to avoid overengineering) */}
+     
       <textarea
         placeholder='Metadata (e.g. {"dept":"HR"})'
         value={JSON.stringify(node.data?.metadata || {})}
